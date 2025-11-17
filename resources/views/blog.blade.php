@@ -14,6 +14,13 @@
         <a href="/project">Project</a>
 
         <h1>Halaman Blog</h1>
+        @foreach ($posts as $post)
+        <article class="space-y-2 text-[2em] text-black">
+            <h2><a href="/blog/{{ $post->slug }}">{{ $post->title }}</a></h2>
+            <p>{{ $post->body }}</p>
+            <p>{{ $post->created_at->diffForHumans() }}</p>
+        </article>
+        @endforeach
     </div>
 </body>
 </html>

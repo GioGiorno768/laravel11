@@ -2,6 +2,7 @@
 
 namespace App\Http\Controllers;
 
+use App\Models\Post;
 use App\Models\User;
 use Illuminate\Http\Request;
 use Illuminate\View\View;
@@ -14,7 +15,7 @@ class PageController extends Controller
     }
     public function about() : View
     {
-        $user = User::find();
+        $user = User::find(1);
         return view('about', [
             'user' => $user
         ]);
@@ -25,7 +26,11 @@ class PageController extends Controller
     }
     public function blog() : View
     {
-        return view('blog');
+        $posts = Post::all();
+
+        return view('blog', [
+            'posts' => $posts
+        ]);
     }
 
     public function project() : View 
