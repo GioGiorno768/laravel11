@@ -2,6 +2,7 @@
 
 namespace App\Http\Controllers;
 
+use App\Models\User;
 use Illuminate\Http\Request;
 use Illuminate\View\View;
 
@@ -13,9 +14,9 @@ class PageController extends Controller
     }
     public function about() : View
     {
+        $user = User::find();
         return view('about', [
-            'name' => 'Andi',
-            'email' => '8yHbF@example.com'
+            'user' => $user
         ]);
     }
     public function contact() : View

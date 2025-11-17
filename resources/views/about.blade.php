@@ -16,8 +16,8 @@
 
         <h1>Halaman About</h1>
         <div>
-            <h3>Nama : {{ $name }}</h3>
-            <h3>email : {{ $email }}</h3>
+            <h3>Nama : {{ $user->name }}</h3>
+            <h3>email : {{ $email->email }}</h3>
         </div>
     </div>
 </body>
