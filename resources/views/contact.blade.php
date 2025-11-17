@@ -9,8 +9,10 @@
      <div>
         <a href="/">Home</a>
         <a href="/about">About</a>
-        <a href="blog">Blog</a>
-        <a href="contact">Contact</a>
+        <a href="/blog">Blog</a>
+        <a href="/contact">Contact</a>
+        <a href="/project">Project</a>
+
         <h1>Halaman Contact</h1>
     </div>
 </body>

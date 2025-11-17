@@ -26,4 +26,12 @@ class PageController extends Controller
     {
         return view('blog');
     }
+
+    public function project() : View 
+    {
+        return view('project', [
+            'name' => 'Project Andi', 
+            'desc' => 'Project Andi'
+        ]);
+    }
 }

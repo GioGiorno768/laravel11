@@ -10,8 +10,10 @@
     <div>
         <a href="/">Home</a>
         <a href="/about">About</a>
-        <a href="blog">Blog</a>
-        <a href="contact">Contact</a>
+       <a href="/blog">Blog</a>
+        <a href="/contact">Contact</a>
+        <a href="/project">Project</a>
+
         <h1>Halaman About</h1>
         <div>
             <h3>Nama : {{ $name }}</h3>

@@ -7,3 +7,4 @@ Route::get('/', [PageController::class, 'home']);
 Route::get('/about', [PageController::class, 'about']);
 Route::get('/blog', [PageController::class, 'blog']);
 Route::get('/contact', [PageController::class, 'contact']);
+Route::get("/project", [PageController::class, 'project']);
